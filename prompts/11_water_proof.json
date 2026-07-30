@@ -1,0 +1,68 @@
+{
+  "id": "11_water_proof",
+  "shot_intent": "Cinematic underwater shot proving the 100 m water resistance claim. A calm hand drifts through pale aqua water — clean negative space for the WebGL ring to composite, suspended mid-frame. Sells durability without aquatic cliche.",
+  "aspect_ratio": "21:9",
+  "deliverable_use": "public/assets/water-proof.webp — full-bleed 'Water resistance' band section",
+  "subject": {
+    "primary": "Calm relaxed hand suspended mid-water, fingers gently spread, soft caustic light playing across skin",
+    "secondary": "Single column of slow rising air bubbles in the upper-right, slightly out of focus",
+    "identity_lock": null,
+    "negative_subject": ["actual ring on finger", "watches", "branded swimwear", "pool tile edges", "logos"]
+  },
+  "subject_detail": {
+    "hand": "single relaxed open hand, fingers softly extended, no jewelry, natural skin texture under water",
+    "water": "pale aqua tinted water with slight refractive distortion at fingertips, soft caustic light patterns playing across the back of the hand"
+  },
+  "environment": {
+    "location": "deep open water, no visible pool walls or bottom",
+    "background_layers": [
+      "graduated aqua-to-deep-teal background, no visible bottom",
+      "soft caustic light rays slanting down from upper-frame",
+      "very subtle particulate suspended in water, painterly"
+    ],
+    "atmosphere": "weightless, cinematic, calm under pressure",
+    "weather": "underwater, soft surface light from above"
+  },
+  "lighting": {
+    "key": "soft caustic light from upper-frame (implying sun on the surface above)",
+    "fill": "ambient aqua water glow",
+    "rim": "subtle bright caustic patches on the top of the hand",
+    "shadow_quality": "soft, painterly, dappled",
+    "color_temperature_K": 6200
+  },
+  "color_palette": {
+    "primary": ["#A8C5C7", "#7C9FA8", "#5E7B7E"],
+    "secondary": ["#3D5854"],
+    "accent": ["#E8DCD0"],
+    "mood": "calm cinematic underwater, premium durability"
+  },
+  "camera": {
+    "lens_mm": 35,
+    "aperture_f": 4.0,
+    "shutter": "1/500",
+    "iso": 400,
+    "perspective": "eye-level with hand, hand framed left third, vast open water filling right two-thirds",
+    "composition": "hand left third, generous open negative space center+right for ring composite, bubbles upper-right",
+    "depth_of_field": "medium — hand crisp, water dissolves to soft aqua wash"
+  },
+  "style": {
+    "aesthetic": "Tom Ford perfume campaign meets Apple Watch Ultra durability still",
+    "rendering": "photorealistic underwater cinema, cinematic Arri Alexa feel",
+    "grain": "fine natural grain, slight underwater softness",
+    "post": "cool teal grade, lifted blacks, restrained contrast"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "center_third": "RESERVED — WebGL ring suspended just above the hand's fingers",
+      "lower_strip": "RESERVED for '100 m water-resistance' spec line"
+    }
+  },
+  "negative_prompt": [
+    "actual ring on finger", "watches",
+    "pool tile", "pool ladder", "visible pool floor",
+    "swimming suit", "wetsuit logos",
+    "dramatic shark / fish",
+    "harsh sun rays cliche", "neon",
+    "AI plastic skin", "instagram filter"
+  ]
+}

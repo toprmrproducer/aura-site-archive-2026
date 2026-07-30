@@ -1,0 +1,69 @@
+{
+  "id": "12_charging_dock_macro",
+  "shot_intent": "Product macro of the charging dock — a small precision-machined puck of brushed aluminum with a subtle ring-shaped magnetic well at the top. Faint glow at the contact ring. The WebGL ring composites suspended just above the dock, mid-charge. Sells the daily ritual.",
+  "aspect_ratio": "1:1",
+  "deliverable_use": "public/assets/charging-dock.webp — Charging Dock product still / 'Battery life' section",
+  "subject": {
+    "primary": "Small precision-machined puck-shaped charging dock, brushed aluminum top with a recessed magnetic ring well, dark anodized base",
+    "secondary": "Single thin braided USB-C cable trailing off the back-left of the dock, fading into soft bokeh",
+    "identity_lock": null,
+    "negative_subject": ["actual ring on dock", "branded text on dock", "messy cable nest", "wall plug visible"]
+  },
+  "subject_detail": {
+    "dock_material": "top: brushed silver aluminum with circular grain; base: dark anodized matte black; magnetic well: subtle inset ring with a faint warm-white LED glow",
+    "scale": "dock fills 35% of frame, hyper-macro feel",
+    "cable": "braided fabric USB-C in muted dawn-pink, single graceful curve trailing off-frame"
+  },
+  "environment": {
+    "location": "dark engineering surface, brushed concrete or matte stone",
+    "background_layers": [
+      "deep charcoal radial gradient",
+      "subtle warm peach key from upper-left",
+      "faint cyan rim from behind dock for product separation"
+    ],
+    "atmosphere": "premium product macro, Apple keynote",
+    "weather": null
+  },
+  "lighting": {
+    "key": "soft rectangle light upper-left, raking across brushed aluminum",
+    "fill": "subtle warm peach bounce camera-right",
+    "rim": "single specular highlight along the dock's top edge",
+    "shadow_quality": "soft circular shadow under dock",
+    "color_temperature_K": 5200
+  },
+  "color_palette": {
+    "primary": ["#0E1014", "#1A1D24", "#2A2F38"],
+    "secondary": ["#C0C7D2", "#8892A0"],
+    "accent": ["#F4D9D0", "#7DD3FC"],
+    "mood": "precision tech, premium ritual, considered hardware"
+  },
+  "camera": {
+    "lens_mm": 100,
+    "aperture_f": 6.3,
+    "shutter": "1/160",
+    "iso": 100,
+    "perspective": "slight elevated three-quarter view, looking down at 25 degrees onto the dock",
+    "composition": "dock centered, fills 35 percent of frame, generous negative space above for WebGL ring composite + below for spec callouts",
+    "depth_of_field": "razor shallow on dock top, cable softly falls out of focus"
+  },
+  "style": {
+    "aesthetic": "Apple product page macro, Leica S product still",
+    "rendering": "photorealistic CGI / hyper-real product photography",
+    "grain": "none — clean digital",
+    "post": "warm key, cool rim, restrained contrast"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "above_dock": "RESERVED — WebGL ring floats just above the magnetic well",
+      "below_dock": "RESERVED for '7-day battery · 90 min full charge' spec line"
+    }
+  },
+  "negative_prompt": [
+    "actual ring on dock", "any jewelry visible",
+    "branded text", "logos",
+    "wall outlet", "messy cables", "tangled cord",
+    "consumer plastic charger cliche",
+    "neon", "rainbow oversaturation",
+    "low resolution", "soft focus on the dock itself"
+  ]
+}

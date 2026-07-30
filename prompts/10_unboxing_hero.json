@@ -1,0 +1,69 @@
+{
+  "id": "10_unboxing_hero",
+  "shot_intent": "Premium packaging reveal shot. A linen-textured box sits half-open, soft tissue paper unfolded around a velvet ring cradle. The WebGL ring composites floating just above the cradle. Sells craftsmanship + unboxing ritual.",
+  "aspect_ratio": "4:5",
+  "deliverable_use": "public/assets/unboxing-hero.webp — 'In the box' / packaging section",
+  "subject": {
+    "primary": "Half-open premium box, soft linen-textured exterior in warm dawn pink, lid lifted at an angle",
+    "secondary": "Soft cream tissue paper unfolded inside, revealing a charcoal velvet ring cradle with a small empty depression at center (WebGL ring composites above the depression)",
+    "identity_lock": null,
+    "negative_subject": ["actual ring in the box", "people", "hands", "branded text", "logos on box"]
+  },
+  "subject_detail": {
+    "box_material": "linen-wrapped rigid box, warm dawn-pink exterior, no visible branding",
+    "interior": "soft cream tissue paper organically unfolded, charcoal velvet ring cradle with small empty domed depression",
+    "scale": "box fills 60% of frame, viewer-eye level with the cradle"
+  },
+  "environment": {
+    "location": "polished concrete surface with soft cast shadow from off-frame window",
+    "background_layers": [
+      "polished warm-gray concrete, very softly defocused",
+      "long soft cast shadow stretching off camera-right",
+      "single sprig of dried lavender just visible in upper-left corner, soft bokeh"
+    ],
+    "atmosphere": "premium ritual reveal, slow morning",
+    "weather": null
+  },
+  "lighting": {
+    "key": "soft window light camera-left, raking across box at low angle",
+    "fill": "warm bounce from off-frame linen drape",
+    "rim": "soft highlight on the lifted lid edge",
+    "shadow_quality": "long, soft, painterly",
+    "color_temperature_K": 4400
+  },
+  "color_palette": {
+    "primary": ["#E8DCD0", "#D4C2B0", "#B89E8C"],
+    "secondary": ["#2A2F38", "#5E6B7E"],
+    "accent": ["#F4D9D0"],
+    "mood": "premium ritual, quiet luxury, considered craft"
+  },
+  "camera": {
+    "lens_mm": 50,
+    "aperture_f": 4.0,
+    "shutter": "1/200",
+    "iso": 200,
+    "perspective": "low three-quarter angle, viewer-eye-level with the cradle, looking slightly into the box",
+    "composition": "box centered-left lower-third, generous negative space upper-right for headline + ring composite above the cradle",
+    "depth_of_field": "shallow — box materials crisp, background dissolves"
+  },
+  "style": {
+    "aesthetic": "Aesop unboxing still, Le Labo packaging editorial",
+    "rendering": "photorealistic, slow editorial cinema",
+    "grain": "fine medium-format film grain",
+    "post": "warm neutral white balance, lifted blacks, restrained contrast"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "above_cradle": "RESERVED — WebGL ring floats above the velvet depression",
+      "upper_right": "RESERVED for 'In the box' headline + spec list"
+    }
+  },
+  "negative_prompt": [
+    "actual ring inside the box", "any jewelry visible",
+    "people", "hands", "fingers",
+    "branded text on packaging", "logos",
+    "shiny plastic packaging", "amazon-brown cardboard cliche",
+    "messy tissue", "torn paper",
+    "neon", "harsh sun flare"
+  ]
+}

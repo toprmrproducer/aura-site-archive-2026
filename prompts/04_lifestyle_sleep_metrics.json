@@ -1,0 +1,70 @@
+{
+  "id": "04_lifestyle_sleep_metrics",
+  "shot_intent": "Calm lifestyle vignette for the 'Sleep monitor' / 'Health metrics' benefits section. Woman in bed at dawn, hand resting on linen, soft ambient light. No ring visible — the ring overlays via WebGL when this section is in viewport.",
+  "aspect_ratio": "16:9",
+  "deliverable_use": "public/assets/benefit-sleep.webp — Benefits section background plate",
+  "subject": {
+    "primary": "Woman lying on her side in a soft linen-dressed bed, half-asleep, dawn light spilling across her face",
+    "secondary": "Hand resting open near her face on the pillow (this is where the WebGL ring will appear to sit)",
+    "identity_lock": null,
+    "negative_subject": ["any actual ring on hand", "watches", "phone visible", "screens"]
+  },
+  "subject_detail": {
+    "ethnicity": "european, soft warm undertone",
+    "hair": "loose tousled dark blonde, fanned naturally across pillow",
+    "expression": "eyes closed, peaceful, half-smile of deep rest",
+    "wardrobe": "ivory silk camisole, one strap relaxed off shoulder, white linen duvet",
+    "pose": "side-lying, left hand open near pillow with index finger gently extended — clean space where ring will overlay"
+  },
+  "environment": {
+    "location": "minimalist bedroom at first light, oak floor, white linen bedding",
+    "background_layers": [
+      "softly defocused window with sheer linen curtain, dawn glow filtering through",
+      "white-washed plaster wall, subtle warm cast",
+      "single ceramic vase with dried wheat stems on a side table, soft bokeh"
+    ],
+    "atmosphere": "tranquil, restorative, expensive calm",
+    "weather": "clear dawn outside, completely still room"
+  },
+  "lighting": {
+    "key": "soft directional dawn light through window, low angle, camera-right",
+    "fill": "warm white wall bounce camera-left",
+    "rim": "subtle hair light from window separating her from pillow",
+    "shadow_quality": "long soft shadows across linen, gentle on face",
+    "color_temperature_K": 4400
+  },
+  "color_palette": {
+    "primary": ["#F4EDE4", "#E8DCCC", "#D4C2AC"],
+    "secondary": ["#C9B5A0", "#8B7560"],
+    "accent": ["#F0C9A8"],
+    "mood": "warm linen, dawn calm, restorative"
+  },
+  "camera": {
+    "lens_mm": 50,
+    "aperture_f": 2.0,
+    "shutter": "1/160",
+    "iso": 400,
+    "perspective": "eye-level with bed, soft side angle, framed from chest up showing face + hand",
+    "composition": "face on left third, hand on right third — clean negative pillow space between them for WebGL ring",
+    "depth_of_field": "shallow — face and hand crisp, background dissolves"
+  },
+  "style": {
+    "aesthetic": "Aman Resort editorial, Loewe campaign calm",
+    "rendering": "photorealistic, magazine print, soft cinematic",
+    "grain": "fine natural film grain, Portra 400 feel",
+    "post": "warm white balance, lifted shadows, no HDR"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "center_pillow": "RESERVED — WebGL ring will animate into this space as section enters viewport",
+      "left_overlay": "RESERVED for 'Sleep monitor' benefit copy block"
+    }
+  },
+  "negative_prompt": [
+    "any jewelry on hand", "actual ring on finger", "watches", "fitness tracker on wrist",
+    "phone", "laptop", "screens", "alarm clock with digits",
+    "messy room", "cluttered nightstand", "harsh morning sun",
+    "open-eye direct gaze", "model posed look", "lingerie cliche",
+    "neon", "oversaturation", "AI plastic skin"
+  ]
+}

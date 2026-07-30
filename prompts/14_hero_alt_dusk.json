@@ -1,0 +1,65 @@
+{
+  "id": "14_hero_alt_dusk",
+  "shot_intent": "A/B variant of the hero — same composition as 01_hero_mountain but at dusk. Used to A/B-test the dawn vs dusk palette, and for an automated dark-mode hero swap. The 3D WebGL ring composites on top — leave the central area visually clean.",
+  "aspect_ratio": "16:9",
+  "deliverable_use": "public/assets/hero-bg-dusk.webp — alternate hero background (dark mode / A/B)",
+  "subject": {
+    "primary": "Solitary moss-covered granite outcrop rising from low cloud cover at last light",
+    "secondary": "Distant snow-capped peaks fading into deep violet haze",
+    "identity_lock": null,
+    "negative_subject": ["jewelry", "rings", "people", "text", "logos", "stars too bright", "moon"]
+  },
+  "environment": {
+    "location": "high-altitude alpine summit at last light, just past sunset",
+    "background_layers": [
+      "smooth gradient sky from deep violet at horizon to indigo to inky navy at zenith",
+      "distant glacier-capped peaks fading into cool blue-violet haze",
+      "low rolling cloud bank wrapping the mid-ground rocks, faintly underlit warm",
+      "foreground granite boulders in deep silhouette with a single rim of warm afterglow"
+    ],
+    "atmosphere": "still, contemplative, last-light calm",
+    "weather": "completely still, soft fog, no wind, no visible stars yet"
+  },
+  "lighting": {
+    "key": "warm afterglow from off-frame horizon, very low angle, raking left edge of rocks",
+    "fill": "ambient violet sky bounce",
+    "rim": "thin warm peach kiss along the upper rock edge",
+    "shadow_quality": "deep but soft, low contrast",
+    "color_temperature_K": 3200
+  },
+  "color_palette": {
+    "primary": ["#2A2F4E", "#3D4670", "#5C6B9A"],
+    "secondary": ["#8B6F9E", "#A8B5C7"],
+    "accent": ["#F0A858", "#D4A5A5"],
+    "mood": "dusk calm, deep premium, restful close-of-day"
+  },
+  "camera": {
+    "lens_mm": 50,
+    "aperture_f": 5.6,
+    "shutter": "1/125",
+    "iso": 400,
+    "perspective": "eye-level, very slight low angle looking up at the rock outcrop",
+    "composition": "rock mass occupies lower third, sky fills top two thirds, negative space reserved center-frame for ring composite",
+    "depth_of_field": "deep — foreground moss crisp, distant peaks soft"
+  },
+  "style": {
+    "aesthetic": "high-end editorial wellness photography at dusk, Aman resort dusk feel",
+    "rendering": "photorealistic, cinematic, museum-print quality",
+    "grain": "subtle natural medium-format film grain",
+    "post": "deep blacks, restrained saturation, warm afterglow accent"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "top_left_text": "Wellness inspired by nature (dusk variant)",
+      "top_right_card": "lifestyle portrait insert",
+      "center": "RESERVED for 3D WebGL ring — leave clean, slightly darker halo of sky"
+    }
+  },
+  "negative_prompt": [
+    "text", "watermark", "logos", "any jewelry", "any rings", "humans",
+    "bright moon", "shooting stars", "obvious milky way cliche",
+    "harsh blue cast", "harsh artificial light",
+    "fisheye distortion", "low resolution",
+    "AI plastic look"
+  ]
+}

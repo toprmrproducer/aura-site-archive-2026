@@ -1,0 +1,69 @@
+{
+  "id": "02_lifestyle_portrait_card",
+  "shot_intent": "Small lifestyle portrait insert that sits top-right of the hero (Find your size card). Calm woman, head-and-shoulders, soft natural smile. No ring visible — wellness mood, not product shot.",
+  "aspect_ratio": "4:5",
+  "deliverable_use": "public/assets/hero-portrait.webp — Find Your Size card on hero",
+  "subject": {
+    "primary": "Woman, mid-twenties to early-thirties, soft natural beauty, calm direct gaze just past camera",
+    "secondary": null,
+    "identity_lock": null,
+    "negative_subject": ["jewelry on hands", "rings", "watches", "heavy makeup", "fake tan"]
+  },
+  "subject_detail": {
+    "ethnicity": "ambiguous mediterranean / latina, warm undertone",
+    "hair": "shoulder-length, soft natural waves, warm brown with subtle caramel highlights",
+    "expression": "soft genuine smile, eyes warm and present, not posed",
+    "makeup": "no-makeup makeup — peach blush, lip tint, defined lashes only, visible skin texture",
+    "skin": "natural skin tone with realistic subsurface scattering, visible pores, no AI smoothing",
+    "wardrobe": "oversized soft cream cashmere sweater, neckline relaxed off one shoulder"
+  },
+  "environment": {
+    "location": "neutral seamless cream studio backdrop, very softly lit",
+    "background_layers": [
+      "smooth cream-to-blush gradient seamless backdrop",
+      "subtle vignette top corners to focus on face"
+    ],
+    "atmosphere": "calm, premium spa wellness editorial",
+    "weather": null
+  },
+  "lighting": {
+    "key": "large soft box camera-left, 45 degrees high",
+    "fill": "subtle white bounce camera-right",
+    "rim": "soft warm hair light from behind",
+    "shadow_quality": "very soft, low contrast, flattering",
+    "color_temperature_K": 5200
+  },
+  "color_palette": {
+    "primary": ["#F4E4DC", "#E8D0C5", "#D4B5A8"],
+    "secondary": ["#C9A98C"],
+    "accent": ["#8B6F5C"],
+    "mood": "warm cream, blush undertone, premium wellness"
+  },
+  "camera": {
+    "lens_mm": 85,
+    "aperture_f": 2.8,
+    "shutter": "1/200",
+    "iso": 200,
+    "perspective": "eye-level, head and upper shoulders only, slight three-quarter face turn",
+    "composition": "face occupies upper 60% of frame, generous negative space below shoulders, head centered with eyes on upper third line",
+    "depth_of_field": "shallow — eyes tack sharp, hair softly falling out of focus"
+  },
+  "style": {
+    "aesthetic": "Kinfolk wellness editorial, Aesop product portrait",
+    "rendering": "photorealistic, magazine-print quality, natural skin",
+    "grain": "fine natural grain, magazine print feel",
+    "post": "warm white balance, gentle skin retouch, no aggressive smoothing"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "bottom_overlay": "RESERVED for 'Find your size →' typography overlay"
+    }
+  },
+  "negative_prompt": [
+    "any jewelry", "any rings", "watches", "necklaces", "earrings beyond tiny stud",
+    "heavy makeup", "red lipstick", "false lashes",
+    "AI plastic skin", "instagram filter smoothing",
+    "open mouth teeth smile", "model agency cliche pose",
+    "neon", "harsh shadows", "studio background paper seams"
+  ]
+}

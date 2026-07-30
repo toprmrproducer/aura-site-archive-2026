@@ -1,0 +1,71 @@
+{
+  "id": "08_about_founder_portrait",
+  "shot_intent": "Editorial founder portrait for the About / 'Why AURA exists' section. Single sitter, environmental portrait in a serene workshop-meets-wellness-lab space. Implies engineering depth + calm intent. No ring visible — the WebGL ring sits beside them via composite.",
+  "aspect_ratio": "3:4",
+  "deliverable_use": "public/assets/about-founder.webp — About section hero portrait",
+  "subject": {
+    "primary": "Founder portrait — calm contemplative seated pose at a long ash-wood worktable in a daylight-flooded studio",
+    "secondary": "Stack of three small notebooks, one fine mechanical pencil, and a single white ceramic cup on the table",
+    "identity_lock": null,
+    "negative_subject": ["jewelry on hands", "watch", "phone", "laptop screen visible", "logos"]
+  },
+  "subject_detail": {
+    "ethnicity": "neutral warm undertone, late thirties",
+    "hair": "short tousled dark hair, very lightly silvered at temples",
+    "expression": "soft contemplative half-smile, eyes off-camera looking down at the worktable",
+    "wardrobe": "raw linen oversized shirt in soft oat, sleeves rolled to forearm, no accessories",
+    "pose": "seated three-quarter turn toward camera, forearms resting on the worktable, hands lightly clasped"
+  },
+  "environment": {
+    "location": "long ash-wood worktable in a converted Scandinavian workshop with floor-to-ceiling north-facing windows",
+    "background_layers": [
+      "softly defocused white-washed brick wall",
+      "single trailing pothos plant on a high shelf, slightly out of focus",
+      "diffused daylight from off-frame left, gentle vertical light gradient on the wall",
+      "muted ceramic test pieces lined along the far edge of the worktable"
+    ],
+    "atmosphere": "quiet craftsman, Kinfolk-meets-Dyson-engineer",
+    "weather": "soft overcast daylight"
+  },
+  "lighting": {
+    "key": "huge north-facing window camera-left, even diffused daylight",
+    "fill": "soft white wall bounce camera-right",
+    "rim": "subtle hair separation light from window",
+    "shadow_quality": "long soft shadows on the worktable",
+    "color_temperature_K": 5400
+  },
+  "color_palette": {
+    "primary": ["#E8DCD0", "#D4C2B0", "#B89E8C"],
+    "secondary": ["#8B7560", "#5C4A3E"],
+    "accent": ["#A8B5A8"],
+    "mood": "quiet craftsman, premium calm, considered"
+  },
+  "camera": {
+    "lens_mm": 50,
+    "aperture_f": 2.8,
+    "shutter": "1/200",
+    "iso": 200,
+    "perspective": "eye-level seated, slight three-quarter angle, framed from worktable up to just above the head",
+    "composition": "subject occupies left two-thirds, generous negative space camera-right reserved for ring composite + About copy",
+    "depth_of_field": "shallow — subject crisp, background dissolves into soft daylight bokeh"
+  },
+  "style": {
+    "aesthetic": "Annie Leibovitz environmental portrait meets Aesop founder feature",
+    "rendering": "photorealistic, magazine print, natural skin texture",
+    "grain": "fine natural medium-format grain",
+    "post": "warm neutral white balance, lifted blacks, restrained contrast, no skin smoothing"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "right_third": "RESERVED — WebGL ring sits beside founder + About copy stacks under it"
+    }
+  },
+  "negative_prompt": [
+    "any jewelry", "watches", "rings on hands",
+    "branded clothing", "logos on cups or notebooks",
+    "phone screens", "laptop", "modern tech clutter",
+    "open-mouth teeth smile", "corporate stock pose",
+    "AI plastic skin", "instagram smoothing",
+    "harsh shadows", "neon"
+  ]
+}

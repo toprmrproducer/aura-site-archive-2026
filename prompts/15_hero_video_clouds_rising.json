@@ -1,0 +1,103 @@
+{
+  "id": "15_hero_video_clouds_horizontal_sunrise",
+  "shot_intent": "Loop-ready 16:9 hero video. Static foreground composition identical to 01_hero_mountain.json (moss-covered granite outcrop, distant peaks, WebGL ring composites on top). Motion lives BEHIND the peak: a horizontal cloud band drifts sideways behind the rocks, while warm sunrise rays rake across the peak from a low side angle. Color MUST read VIBRANT and HIGH-CONTRAST. The previous v1 (clouds rising vertically with a pastel grade) was rejected for looking dull, so this v2 swaps to a horizontal drift + sunrise rays + a saturated grade.",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 10,
+  "loopable": true,
+  "deliverable_use": "Replaces the Cloudinary mp4 URL in components/sections/Hero.tsx as the looping hero bg video. Drop the final mp4 at public/assets/hero-bg.mp4 OR re-upload to Cloudinary and swap the URL.",
+
+  "subject": {
+    "primary": "Moss-covered granite outcrop in the foreground, alpine sunrise, sharp warm side-light raking across the rocks",
+    "secondary": "Distant snow-capped peaks rising through a horizontal cloud band on the horizon",
+    "negative_subject": ["jewelry", "rings", "people", "birds", "text", "logos", "ring overlay (composited via WebGL)"]
+  },
+
+  "motion": {
+    "primary": "Horizontal cloud band drifts sideways BEHIND the foreground peak, left to right at a slow steady pace. Clouds wrap and weave between the distant mountain silhouettes.",
+    "secondary": "Subtle volumetric sun rays rake diagonally across the peak from a low side angle (warm sunrise direction), shifting brightness gently across the rocks as the cloud cover passes the sun",
+    "atmospheric": "Faint sparse fog tendrils drift the SAME horizontal direction near the base. No vertical motion.",
+    "sky": "Saturated dawn gradient holds steady. No global hue shift, only the local light raking from sun-ray passes.",
+    "camera": "LOCKED tripod. Zero pan, zero zoom. Foreground rocks completely stable so the WebGL ring stays aligned. Loop integrity is non-negotiable.",
+    "loop_handling": "First and last frame must match within 2% pixel diff. Cloud band that exits the right edge of frame must be reintroduced from the left at the same phase, so the loop is invisible."
+  },
+
+  "environment": {
+    "location": "High-altitude alpine summit at sunrise, sun is just above the horizon and angled to one side (camera-left), casting long warm rays across the scene",
+    "background_layers": [
+      "Saturated sunrise sky: deep coral orange near the sun, vibrant peach mid, warm rose, transitioning to vivid lavender and cobalt blue at zenith",
+      "Snow-capped distant peaks with strong warm rim-light catching the snow edges",
+      "Horizontal cloud band drifting across the upper mid-ground, partially backlit so its leading edges glow",
+      "Moss-covered granite boulders catching strong warm rim light on their tops, deep mossy greens in shadow contrast"
+    ],
+    "atmosphere": "Sunrise, alive, premium nature documentary quality. NOT muted. NOT pastel. Push the contrast.",
+    "weather": "Calm but visibly moving cloud band, no wind on the foreground"
+  },
+
+  "lighting": {
+    "key": "Hard low-angle sunrise sun camera-LEFT, raking warm orange-gold light across the rocks. Long defined shadows on the moss.",
+    "fill": "Vibrant sky bounce in coral and lavender, lifts shadow detail without flattening contrast",
+    "rim": "STRONG warm orange kiss on the top edges of the rocks, the leading cloud edges, and the snow caps. The rim is the hero — keep it bright.",
+    "sun_rays": "Visible volumetric god-rays angled diagonally from the sun position. Soft but distinctly present. Animate intensity as clouds pass.",
+    "shadow_quality": "Long, directional, NOT soft. We want depth and shape definition.",
+    "color_temperature_K": 3400,
+    "saturation": "HIGH. Push warm tones aggressively. Saturated coral, peach, lavender, cobalt. No desaturation pass.",
+    "contrast": "HIGH. Lifted blacks but a strong S-curve through the mids. Highlights protected but bright."
+  },
+
+  "color_palette": {
+    "primary": ["#FF8866", "#FF9F76", "#F58B5F"],
+    "secondary": ["#C66CB8", "#8B6FB8", "#5274C7"],
+    "accent": ["#FFD68F", "#FFB58A", "#FFE2B8"],
+    "mood": "Vivid alpine sunrise, premium, high-contrast, alive. Reads like the cover of a National Geographic issue, not like a wellness Instagram filter."
+  },
+
+  "camera": {
+    "lens_mm": 50,
+    "aperture_f": 5.6,
+    "perspective": "Eye-level, very slight low angle looking up at the rock outcrop",
+    "composition": "Rule of thirds: rock mass lower third, sky upper two thirds. Sun positioned in upper-left third. Negative space center-frame for WebGL ring composite.",
+    "depth_of_field": "Deep: foreground moss crisp, distant peaks soft",
+    "motion_blur": "Natural shutter on moving clouds only, zero blur on locked rocks"
+  },
+
+  "style": {
+    "aesthetic": "High-end nature cinematography meets Apple keynote opener. National Geographic film still meets a luxury wellness brand teaser.",
+    "rendering": "Photorealistic, cinematic, vibrant high-contrast color grade",
+    "grain": "Subtle medium-format film grain applied POST-encode so it does not crawl",
+    "post": "Lifted blacks (~6-8 IRE), strong S-curve mids, saturated warm coral/peach/lavender mids, protected highlights. No HDR halos. No washed look."
+  },
+
+  "composition_guides": {
+    "safe_zones": {
+      "top_left_text": "Wellness inspired by nature (HTML overlay must read against the bright sky — sun is in this region, so test legibility)",
+      "top_right_card": "Right-column hero card (HTML)",
+      "center": "RESERVED for 3D WebGL ring composite. The center 35% of frame should stay calm enough that ring shadows + reflections read cleanly. Cloud motion in this zone should be SUBTLE.",
+      "bottom_center": "RESERVED for Shop Now CTA pill"
+    }
+  },
+
+  "technical": {
+    "model_targets": ["Runway Gen-3 Alpha Turbo", "Kling 1.6 Pro", "Veo 3", "Higgsfield Lite", "Sora"],
+    "resolution": "1920x1080 minimum, 2560x1440 preferred",
+    "framerate_fps": 30,
+    "codec": "H.264 high profile at 8 Mbps target for hero loop. ProRes 422 for further grading.",
+    "delivery_format": "MP4 for direct browser playback"
+  },
+
+  "negative_prompt": [
+    "text", "watermark", "logos",
+    "any jewelry", "any rings",
+    "humans", "animals", "birds",
+    "harsh lens flare artifacts", "rainbow chromatic aberration",
+    "muddy or desaturated grade", "washed-out pastel look",
+    "stock-photo cheese",
+    "tilt-shift", "fisheye distortion",
+    "low resolution", "deformed geometry",
+    "HDR halos", "plastic look", "AI smoothing",
+    "color banding in the sky",
+    "rocks moving or drifting", "camera shake", "camera pan", "camera zoom",
+    "vertical cloud motion", "clouds rising upward",
+    "flickering between frames", "abrupt teleport at loop point",
+    "snow falling", "rain", "lens dust"
+  ]
+}

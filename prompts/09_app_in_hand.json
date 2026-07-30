@@ -1,0 +1,68 @@
+{
+  "id": "09_app_in_hand",
+  "shot_intent": "Companion-app lifestyle shot. A calm hand holds a phone showing the AURA companion app (the app UI itself is a blurred wellness dashboard — actual UI ships in the app, not this image). Sells the ecosystem without overloading the shot.",
+  "aspect_ratio": "4:5",
+  "deliverable_use": "public/assets/app-in-hand.webp — Companion App section",
+  "subject": {
+    "primary": "Calm hand softly holding a slim glass smartphone, slight tilt toward camera",
+    "secondary": "Phone screen shows a softly blurred, premium wellness dashboard — abstracted, not a literal app UI",
+    "identity_lock": null,
+    "negative_subject": ["actual readable text on screen", "any brand logos on phone", "smartwatch", "ring on finger"]
+  },
+  "subject_detail": {
+    "hand": "single hand, palm-side gently angled toward camera, soft natural skin texture with visible knuckle wrinkles, no jewelry",
+    "phone": "unbranded slim glass smartphone, matte stone-grey edge, no visible camera bump cliche",
+    "screen_content": "softly blurred abstraction of a wellness dashboard — circular ring-progress indicator, single bar of color, restful background; ALL text rendered as soft horizontal blur, no readable copy",
+    "skin": "natural skin texture, visible pores, no AI smoothing"
+  },
+  "environment": {
+    "location": "out-of-focus warm-gray plaster wall, mid-morning indirect light",
+    "background_layers": [
+      "soft warm gray plaster, dissolved into bokeh",
+      "subtle vertical light gradient",
+      "very faint suggestion of a linen sleeve in lower-left"
+    ],
+    "atmosphere": "calm morning ritual, premium",
+    "weather": null
+  },
+  "lighting": {
+    "key": "soft window light camera-left, diffused",
+    "fill": "subtle warm bounce from off-frame linen",
+    "rim": "single specular highlight along the phone's edge",
+    "shadow_quality": "soft, low contrast",
+    "color_temperature_K": 4800
+  },
+  "color_palette": {
+    "primary": ["#E8DCD0", "#D4C2B0", "#A8B5C7"],
+    "secondary": ["#7C8FA8", "#5C4A3E"],
+    "accent": ["#F4D9D0"],
+    "mood": "quiet morning, premium calm, considered"
+  },
+  "camera": {
+    "lens_mm": 85,
+    "aperture_f": 2.2,
+    "shutter": "1/200",
+    "iso": 200,
+    "perspective": "slight overhead three-quarter angle, hand and phone fill lower two-thirds",
+    "composition": "phone screen on right half, soft hand wrapping left edge, generous out-of-focus background above for headline overlay",
+    "depth_of_field": "razor shallow — phone screen crisp, background pure bokeh wash"
+  },
+  "style": {
+    "aesthetic": "Apple companion-app marketing still, Aesop product calm",
+    "rendering": "photorealistic, magazine print",
+    "grain": "fine natural grain",
+    "post": "neutral warm white balance, restrained contrast"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "top_third": "RESERVED for 'Your day, at a glance.' headline overlay"
+    }
+  },
+  "negative_prompt": [
+    "readable text on phone screen", "branded UI", "any logos",
+    "actual ring on finger", "watches", "fitness bands",
+    "harsh screen glare", "fingerprint smudges",
+    "AI plastic skin", "instagram filter",
+    "neon UI colors", "oversaturation"
+  ]
+}

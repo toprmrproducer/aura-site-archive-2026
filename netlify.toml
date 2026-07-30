@@ -1,0 +1,14 @@
+# Netlify config for the AURA Next.js 14 app. The @netlify/plugin-nextjs
+# package is auto-installed by Netlify when it detects a Next.js project,
+# so the [[plugins]] block here is just to make the contract explicit.
+
+[build]
+  command   = "npm run build"
+  publish   = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+  NPM_FLAGS    = "--legacy-peer-deps"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

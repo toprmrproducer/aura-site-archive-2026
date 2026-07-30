@@ -1,0 +1,69 @@
+{
+  "id": "03_nano_chip_macro",
+  "shot_intent": "Hero macro of the AURA nano-chip — the technology inside the ring. Lives in the Advanced Technology section. Shows engineering credibility. NOT the ring — only the chip module.",
+  "aspect_ratio": "1:1",
+  "deliverable_use": "public/assets/nano-chip.webp — Advanced Technology section",
+  "subject": {
+    "primary": "Tiny square nano-chip module, micro-engineered silicon with visible sensor array (heart rate, SpO2, skin temp)",
+    "secondary": "Faint blue trace lines suggesting circuit pathways, gold contact pads on perimeter",
+    "identity_lock": null,
+    "negative_subject": ["ring", "jewelry band", "human skin", "wrist"]
+  },
+  "subject_detail": {
+    "chip_dimensions": "appears 4mm x 4mm scale, hyper macro",
+    "materials": "polished silicon top surface with iridescent oil-slick sheen, brushed aluminum substrate, gold edge contacts, micro green/red LED dots",
+    "sensors_visible": "two black optical sensor windows, one tiny temperature probe diode",
+    "branding": "no visible branding or text"
+  },
+  "environment": {
+    "location": "dark engineering studio, suspended chip on subtle pedestal of brushed aluminum",
+    "background_layers": [
+      "deep charcoal to near-black radial gradient",
+      "very subtle scan-line light gradient implying clean-room",
+      "soft cyan rim glow behind the chip suggesting power"
+    ],
+    "atmosphere": "premium technology, calm precision, Apple keynote aesthetic",
+    "weather": null
+  },
+  "lighting": {
+    "key": "soft top-down rectangle light, slight angle camera-left",
+    "fill": "very faint cyan accent from behind for product separation",
+    "rim": "single specular highlight tracing the chip's top-left edge",
+    "shadow_quality": "soft circular shadow under chip, no harsh edges",
+    "color_temperature_K": 5600
+  },
+  "color_palette": {
+    "primary": ["#0E1014", "#1A1D24", "#2A2F38"],
+    "secondary": ["#C0C7D2", "#8892A0"],
+    "accent": ["#7DD3FC", "#38BDF8"],
+    "mood": "premium tech, clinical precision, Apple/Anthropic aesthetic"
+  },
+  "camera": {
+    "lens_mm": 100,
+    "aperture_f": 8,
+    "shutter": "1/160",
+    "iso": 100,
+    "perspective": "slight elevated three-quarter view of the chip, looking down at 20 degrees",
+    "composition": "chip centered, fills 40 percent of frame, generous negative space around for label callouts",
+    "depth_of_field": "razor shallow on chip face, background pure bokeh wash"
+  },
+  "style": {
+    "aesthetic": "Apple product page macro, Leica S product still life",
+    "rendering": "photorealistic CGI / hyper-real product photography indistinguishable from real",
+    "grain": "none — clean digital",
+    "post": "slight cyan-orange complementary grade, lifted contrast on chip face"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "top_overlay": "RESERVED for '◆ Nano Chip' pill label",
+      "right_third": "RESERVED for 'Advanced technology for your daily balance' headline"
+    }
+  },
+  "negative_prompt": [
+    "text", "logos", "brand names",
+    "ring shape", "circular jewelry", "wrist", "skin",
+    "messy circuit board", "consumer electronics PCB cliche",
+    "rainbow oversaturation", "neon overkill",
+    "low resolution", "soft focus on the chip itself"
+  ]
+}

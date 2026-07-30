@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* shadcn-style base tokens — used by GlassButton's oklch() color math */
+    --background: 30 50% 96%;
+    --foreground: 220 30% 8%;
+
+    /* Brand glow */
+    --brand: 27 96% 61%;
+    --brand-foreground: 31 97% 72%;
+
+    --bg: #FBF5F1;
+    --ink: #0E1014;
+    --muted: #5E6B7E;
+  }
+  .dark {
+    --background: 220 30% 5%;
+    --foreground: 30 50% 96%;
+    --brand: 31 97% 72%;
+    --brand-foreground: 27 96% 61%;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html { scroll-behavior: auto; }
+body { overflow-x: hidden; }
+
+/* Pinned 3D canvas wrapper — sits behind page content but hits-tests off */
+.ring-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+/* Interactive mode — enabled when scroll is in #hero or #buy.
+   Pointer events go to the canvas so PresentationControls can drag-rotate the ring. */
+.ring-canvas-interactive { pointer-events: auto; }
+.ring-canvas-interactive canvas { cursor: grab; }
+.ring-canvas-interactive canvas:active { cursor: grabbing; }
+
+/* Section utility — full-viewport tracks for choreography hooks.
+   On mobile the strict 100vh min-height is dropped so vertically-tall content
+   (CompanionApp, Unboxing, Benefits) can grow without crushing the layout. */
+.track {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 767px) {
+  .track {
+    min-height: auto;
+    align-items: flex-start;
+  }
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.display-1 {
+  font-family: var(--font-display), 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 0.92;
+}
+
+.cta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: 9999px;
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.55);
+  border: 1px solid rgba(255,255,255,0.7);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  transition: transform 220ms ease, background 220ms ease;
+}
+.cta-pill:hover { transform: translateY(-1px); background: rgba(255,255,255,0.78); }
+
+.glass-card {
+  background: rgba(255,255,255,0.55);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 20px;
+}
+
+/* Hero section placeholder gradient — only renders if no /assets/hero-bg image */
+.hero-bg {
+  background:
+    radial-gradient(120% 80% at 50% 90%, rgba(168,181,199,0.55), transparent 60%),
+    linear-gradient(180deg, #F4D9D0 0%, #E8C5B8 35%, #C9B8C7 65%, #A8B5C7 100%);
+}
+
+.section-bg-1 {
+  background:
+    radial-gradient(80% 60% at 20% 50%, rgba(244,217,208,0.6), transparent 70%),
+    linear-gradient(135deg, #FBF5F1 0%, #F4E4DC 100%);
+}
+
+.section-bg-2 {
+  background:
+    radial-gradient(80% 60% at 80% 50%, rgba(125,211,252,0.18), transparent 70%),
+    linear-gradient(180deg, #0E1014 0%, #1A1D24 100%);
+  color: #F4EDE4;
+}
+
+.section-bg-3 {
+  background:
+    radial-gradient(100% 70% at 50% 50%, rgba(232,220,208,0.7), transparent 70%),
+    linear-gradient(180deg, #F4EDE4 0%, #E8DCD0 100%);
+}
+
+@layer utilities {
+  .glow-effect { position: relative; overflow: hidden; }
+  .glow-effect::before {
+    content: '';
+    z-index: -1;
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 200%; height: 200%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, hsl(var(--brand) / 0.3), transparent 50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  .glow-effect:hover::before { opacity: 1; }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "05_lifestyle_movement_stress",
+  "shot_intent": "Lifestyle vignette for the 'Stress check' / movement section. Woman mid-yoga at sunrise, balanced calm pose, hand resting on knee — clean space for WebGL ring overlay. The site narrative: AURA measures stress as you move.",
+  "aspect_ratio": "16:9",
+  "deliverable_use": "public/assets/benefit-stress.webp — Stress / movement section background plate",
+  "subject": {
+    "primary": "Woman seated in easy meditation pose on a wide wooden deck at sunrise, hands resting open on knees",
+    "secondary": "Open right hand, palm up, fingers slightly extended — composited space for WebGL ring",
+    "identity_lock": null,
+    "negative_subject": ["actual ring on finger", "watches", "phone", "screens", "branded yoga gear"]
+  },
+  "subject_detail": {
+    "ethnicity": "ambiguous warm undertone, athletic build",
+    "hair": "long natural brunette, tied in a relaxed low ponytail, a few strands loose around face",
+    "expression": "eyes gently closed, soft inward smile, deep present calm",
+    "wardrobe": "muted clay-pink seamless ribbed sports bra and matching high-waist leggings, no visible logos",
+    "pose": "seated cross-legged on wooden deck, spine tall, both hands resting open on knees with palms up"
+  },
+  "environment": {
+    "location": "Japanese-style minimalist wooden deck overlooking mist-wrapped pine forest at sunrise",
+    "background_layers": [
+      "soft sunrise sky from peach to pale lavender",
+      "rolling mist sitting low in the forest valley",
+      "silhouettes of distant pine trees fading into haze",
+      "warm honey-toned wooden deck planks, slightly weathered"
+    ],
+    "atmosphere": "serene, embodied, Wim Hof meets ryokan",
+    "weather": "clear sunrise, mist rising from valley, completely still"
+  },
+  "lighting": {
+    "key": "low golden sunrise sun camera-right, raking warm light across deck",
+    "fill": "soft sky bounce from camera-left, cool pale lift",
+    "rim": "warm rim on her hair and shoulders separating her from misty background",
+    "shadow_quality": "long soft warm shadows across deck",
+    "color_temperature_K": 3800
+  },
+  "color_palette": {
+    "primary": ["#E8C9B0", "#D4A88C", "#B8866C"],
+    "secondary": ["#A8B5A8", "#7C8F7C"],
+    "accent": ["#F4D9C0"],
+    "mood": "embodied warmth, sunrise calm, premium athleisure"
+  },
+  "camera": {
+    "lens_mm": 35,
+    "aperture_f": 2.8,
+    "shutter": "1/320",
+    "iso": 200,
+    "perspective": "eye-level with seated subject, slightly off-center camera-left to leave open space for ring composite over her right hand",
+    "composition": "subject on left third of frame, forest mist filling right two-thirds, her resting right hand sits cleanly on center third line",
+    "depth_of_field": "medium — subject crisp, forest dissolves to soft bokeh"
+  },
+  "style": {
+    "aesthetic": "Lululemon-Aritzia premium editorial, Nowhere magazine calm",
+    "rendering": "photorealistic, cinematic, slow morning energy",
+    "grain": "fine natural grain",
+    "post": "warm white balance, lifted shadows, restrained contrast"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "right_hand_area": "RESERVED — WebGL ring animates above her open right palm",
+      "top_right_overlay": "RESERVED for 'Stress check' benefit copy block"
+    }
+  },
+  "negative_prompt": [
+    "actual ring on finger", "watches", "fitness band on wrist",
+    "phone", "yoga mat with brand logo", "studio background",
+    "muscle definition exaggeration", "fake tan", "model agency pose",
+    "open-eye direct gaze at camera", "smiling teeth out",
+    "neon", "oversaturation", "instagram filter", "AI plastic skin"
+  ]
+}

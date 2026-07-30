@@ -1,0 +1,83 @@
+{
+  "id": "07_testimonial_portrait",
+  "shot_intent": "Single testimonial portrait — calm, premium, real-person credibility. Three of these get generated (different subjects) with the same lighting + framing for a consistent testimonial grid.",
+  "aspect_ratio": "4:5",
+  "deliverable_use": "public/assets/testimonial-{1,2,3}.webp — testimonial section grid",
+  "subject": {
+    "primary": "Real-person testimonial portrait — calm, contemplative, soft natural smile",
+    "secondary": null,
+    "identity_lock": null,
+    "negative_subject": ["jewelry on hands visible", "watches", "fitness trackers", "model-agency pose"]
+  },
+  "subject_detail": {
+    "variant_1": {
+      "description": "Man, late thirties, runner-builder physique",
+      "ethnicity": "east asian, warm undertone",
+      "hair": "short black hair, slight gray at temples",
+      "wardrobe": "charcoal merino crew sweater"
+    },
+    "variant_2": {
+      "description": "Woman, early forties, calm executive energy",
+      "ethnicity": "south asian, warm undertone",
+      "hair": "shoulder-length black hair, soft natural waves",
+      "wardrobe": "cream silk shirt, single delicate gold chain (no pendant)"
+    },
+    "variant_3": {
+      "description": "Man, mid sixties, weathered handsome",
+      "ethnicity": "european, weathered",
+      "hair": "short silver, salt-and-pepper stubble",
+      "wardrobe": "navy waxed-cotton jacket over thin gray crewneck"
+    },
+    "expression_all": "soft genuine smile, eyes warm and present looking at camera, not posed",
+    "skin": "natural texture, visible pores, age-appropriate, no AI smoothing"
+  },
+  "environment": {
+    "location": "soft warm-gray seamless studio backdrop",
+    "background_layers": [
+      "clean warm-gray gradient seamless backdrop",
+      "very subtle vignette top corners"
+    ],
+    "atmosphere": "calm, premium, real",
+    "weather": null
+  },
+  "lighting": {
+    "key": "large soft octabox camera-left, slightly elevated",
+    "fill": "subtle silver bounce camera-right",
+    "rim": "soft warm hair light from behind for separation",
+    "shadow_quality": "soft, low contrast, flattering but not flattening",
+    "color_temperature_K": 5200
+  },
+  "color_palette": {
+    "primary": ["#D4CDC2", "#B8AEA0", "#8B8276"],
+    "secondary": ["#5C5448"],
+    "accent": ["#F0E4D4"],
+    "mood": "premium, calm, real, magazine credibility"
+  },
+  "camera": {
+    "lens_mm": 85,
+    "aperture_f": 2.8,
+    "shutter": "1/200",
+    "iso": 200,
+    "perspective": "eye-level, head and upper shoulders, slight three-quarter face turn toward camera-left",
+    "composition": "face on upper-third, generous negative space below shoulders for quote overlay, hands NOT visible",
+    "depth_of_field": "shallow — eyes tack sharp, hair softly falling off"
+  },
+  "style": {
+    "aesthetic": "Annie Leibovitz calm portrait, Mast Brothers credibility shot",
+    "rendering": "photorealistic, magazine print, natural skin",
+    "grain": "fine natural grain",
+    "post": "neutral warm white balance, minimal retouch, no aggressive smoothing"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "below_shoulders": "RESERVED for testimonial quote + name + role overlay"
+    }
+  },
+  "negative_prompt": [
+    "any jewelry on hands", "watches", "fitness trackers", "rings visible",
+    "model-agency pose", "open-mouth teeth smile", "duck face",
+    "AI plastic skin", "instagram filter smoothing",
+    "harsh shadows", "studio paper seams", "neon", "oversaturation",
+    "fake corporate stock photo vibe"
+  ]
+}

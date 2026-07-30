@@ -1,0 +1,62 @@
+{
+  "id": "13_press_strip_bg",
+  "shot_intent": "Subtle full-bleed background plate for an 'As featured in' press strip. Soft warm-gray gradient with a faint paper-grain texture — quiet enough that publication wordmarks (overlaid via Next.js text) read cleanly on top.",
+  "aspect_ratio": "21:9",
+  "deliverable_use": "public/assets/press-strip-bg.webp — Press section background under publication wordmarks",
+  "subject": {
+    "primary": "Abstract full-bleed warm-gray gradient with very faint paper-grain texture",
+    "secondary": "Soft horizontal light sweep across mid-frame, like ambient daylight on a wall",
+    "identity_lock": null,
+    "negative_subject": ["any text", "logos", "people", "objects", "windows", "furniture"]
+  },
+  "environment": {
+    "location": "abstract — no real-world location",
+    "background_layers": [
+      "warm-gray gradient from soft cream at top to pewter at bottom",
+      "very faint cold-press paper grain texture",
+      "subtle horizontal light sweep across the middle third"
+    ],
+    "atmosphere": "calm editorial backdrop, premium magazine spread",
+    "weather": null
+  },
+  "lighting": {
+    "key": "soft ambient daylight implied by a horizontal sweep across mid-frame",
+    "fill": "even diffused across entire frame",
+    "rim": null,
+    "shadow_quality": "no hard shadows, only tonal variation",
+    "color_temperature_K": 5400
+  },
+  "color_palette": {
+    "primary": ["#F4EDE4", "#E8DCD0", "#D4C2B0"],
+    "secondary": ["#A8B5C7", "#7C8FA8"],
+    "accent": null,
+    "mood": "quiet editorial, premium calm"
+  },
+  "camera": {
+    "lens_mm": null,
+    "aperture_f": null,
+    "shutter": null,
+    "iso": null,
+    "perspective": "abstract — no camera, flat 2D composition",
+    "composition": "fully balanced, no focal point — designed to host wordmarks centered horizontally",
+    "depth_of_field": "none"
+  },
+  "style": {
+    "aesthetic": "magazine inside-cover backdrop, Aesop press kit aesthetic",
+    "rendering": "subtle, painterly, almost minimal",
+    "grain": "fine paper-grain texture only",
+    "post": "warm neutral, no contrast pushes"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "center_horizontal_band": "RESERVED — six publication wordmarks render on top in a single horizontal row"
+    }
+  },
+  "negative_prompt": [
+    "any text", "any logos", "any letters",
+    "people", "hands", "faces",
+    "objects", "furniture", "windows",
+    "noise", "heavy grain", "harsh contrast",
+    "colored gradients", "neon", "oversaturation"
+  ]
+}

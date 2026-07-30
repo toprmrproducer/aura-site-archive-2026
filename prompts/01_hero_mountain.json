@@ -1,0 +1,65 @@
+{
+  "id": "01_hero_mountain",
+  "shot_intent": "Hero background plate. The 3D WebGL ring will be composited on top in the center. Do NOT include any ring, jewelry, or product in the generation. Leave the central focal area visually clean.",
+  "aspect_ratio": "16:9",
+  "deliverable_use": "public/assets/hero-bg.webp — full-bleed hero background under WebGL canvas",
+  "subject": {
+    "primary": "Solitary moss-covered granite outcrop rising from low cloud cover at high altitude",
+    "secondary": "Distant snow-capped peaks fading into atmospheric haze",
+    "identity_lock": null,
+    "negative_subject": ["jewelry", "rings", "people", "text", "logos", "products"]
+  },
+  "environment": {
+    "location": "high-altitude alpine summit at first light",
+    "background_layers": [
+      "smooth gradient sky from warm blush peach at horizon to dusty lavender to powder blue at zenith",
+      "distant glacier-capped peaks fading into pale rose haze",
+      "low rolling cloud bank wrapping the mid-ground rocks like fabric",
+      "foreground granite boulders dressed in soft sage moss and tiny alpine wildflowers"
+    ],
+    "atmosphere": "ethereal, weightless, dawn calm, dreamlike",
+    "weather": "completely still, soft fog, zero wind, no birds"
+  },
+  "lighting": {
+    "key": "golden-hour sun behind camera, low angle, warm and directional but soft",
+    "fill": "wide bounced sky light, lifts shadows to medium",
+    "rim": "warm peach kiss on the upper edges of the rocks",
+    "shadow_quality": "long, soft, low contrast",
+    "color_temperature_K": 4200
+  },
+  "color_palette": {
+    "primary": ["#F4D9D0", "#E8C5B8", "#D4A5A5"],
+    "secondary": ["#A8B5C7", "#7C8FA8", "#5E6B7E"],
+    "accent": ["#FFEFD5", "#C9B8A8"],
+    "mood": "blush dawn, weightless, premium wellness, untouched nature"
+  },
+  "camera": {
+    "lens_mm": 50,
+    "aperture_f": 5.6,
+    "shutter": "1/250",
+    "iso": 200,
+    "perspective": "eye-level, very slight low angle looking up at the rock outcrop",
+    "composition": "rule-of-thirds: rock mass occupies lower third, sky fills top two thirds, negative space reserved center-frame for ring composite",
+    "depth_of_field": "deep — foreground moss crisp, distant peaks soft"
+  },
+  "style": {
+    "aesthetic": "high-end editorial wellness photography, Kinfolk meets Apple product launch",
+    "rendering": "photorealistic, cinematic, museum-print quality",
+    "grain": "subtle natural medium-format film grain",
+    "post": "lifted blacks, soft contrast curve, no HDR halos, no oversaturation"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "top_left_text": "Wellness inspired by nature",
+      "top_right_card": "lifestyle portrait insert (rendered as separate asset, composited via Next.js)",
+      "center": "RESERVED for 3D WebGL ring — leave clean, slightly desaturated halo of sky",
+      "bottom_center": "RESERVED for Shop Now CTA pill"
+    }
+  },
+  "negative_prompt": [
+    "text", "watermark", "logos", "any jewelry", "any rings", "humans", "animals",
+    "harsh sun flare", "lens flare", "oversaturation", "stock-photo cheese",
+    "tilt-shift", "fisheye distortion", "low resolution", "deformed geometry",
+    "HDR halos", "plastic look", "AI smoothing"
+  ]
+}

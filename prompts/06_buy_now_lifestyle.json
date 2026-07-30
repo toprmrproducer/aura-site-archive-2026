@@ -1,0 +1,64 @@
+{
+  "id": "06_buy_now_lifestyle",
+  "shot_intent": "Full-bleed editorial lifestyle plate for the Buy Now / conversion section. The WebGL ring centers in front of this image and morphs into the 'Buy Now' CTA. Image must be calm, premium, aspirational — and leave clean center space.",
+  "aspect_ratio": "21:9",
+  "deliverable_use": "public/assets/buy-now-bg.webp — full-bleed cinematic background under Buy Now CTA",
+  "subject": {
+    "primary": "Atmospheric still life: a single linen-wrapped wooden tray on a polished concrete surface, soft side light, dawn",
+    "secondary": "Faint cup of warm ceremonial matcha steam rising on the left edge, fresh sprig of rosemary on the right",
+    "identity_lock": null,
+    "negative_subject": ["humans", "branded packaging", "screens", "actual ring on tray"]
+  },
+  "environment": {
+    "location": "minimal Scandinavian wellness space, dawn light from a tall window off-frame",
+    "background_layers": [
+      "softly defocused polished concrete wall, warm gray",
+      "long soft cast shadow of an off-frame potted olive branch on the right",
+      "very subtle dawn glow bleeding in from camera-left"
+    ],
+    "atmosphere": "premium ritual, slow morning, quiet luxury",
+    "weather": null
+  },
+  "lighting": {
+    "key": "soft directional dawn light raking from camera-left, low angle",
+    "fill": "warm bounce from off-frame linen drape",
+    "rim": "soft kiss of light on the tray's far edge",
+    "shadow_quality": "long, soft, painterly",
+    "color_temperature_K": 4200
+  },
+  "color_palette": {
+    "primary": ["#E8DCD0", "#D4C2B0", "#B89E8C"],
+    "secondary": ["#8B7560", "#5C4A3E"],
+    "accent": ["#7A8C6E"],
+    "mood": "quiet luxury, slow ritual, premium calm"
+  },
+  "camera": {
+    "lens_mm": 50,
+    "aperture_f": 4.0,
+    "shutter": "1/200",
+    "iso": 200,
+    "perspective": "low eye-level with tray surface, slight three-quarter angle, generous headroom above tray for WebGL ring + CTA",
+    "composition": "tray sits on lower third, upper two-thirds of frame is clean warm-gray negative space for ring + 'Buy Now' CTA",
+    "depth_of_field": "shallow — tray surface crisp, background dissolves"
+  },
+  "style": {
+    "aesthetic": "Aesop campaign meets Le Labo still life",
+    "rendering": "photorealistic, slow editorial cinema, Hasselblad print",
+    "grain": "fine natural grain, medium-format feel",
+    "post": "warm white balance, lifted blacks, restrained contrast"
+  },
+  "composition_guides": {
+    "safe_zones": {
+      "upper_two_thirds_center": "RESERVED — WebGL ring lands here and morphs into 'Buy Now' CTA",
+      "below_tray": "RESERVED for price + secondary copy"
+    }
+  },
+  "negative_prompt": [
+    "humans", "hands", "faces",
+    "any ring on tray", "any jewelry visible",
+    "branded packaging", "logos", "text",
+    "messy tabletop", "food styling cliche",
+    "harsh contrast", "neon", "oversaturation",
+    "tilt-shift", "fisheye", "low resolution"
+  ]
+}
